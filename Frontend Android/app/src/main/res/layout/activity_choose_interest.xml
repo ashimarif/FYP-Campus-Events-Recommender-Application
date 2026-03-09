@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2F2F7"
+    tools:context=".auth.ChooseInterestActivity">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="100dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Let's get started!"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#333333" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Tell us what you like so we can recommend the best events for you."
+                android:textSize="16sp"
+                android:textColor="#666666"
+                android:lineSpacingExtra="4dp"/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="#FFFFFF"
+                app:strokeWidth="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="1. Your Faculty"
+                        android:textStyle="bold"
+                        android:textSize="18sp"
+                        android:textColor="#333333"/>
+
+                    <com.google.android.material.chip.ChipGroup
+                        android:id="@+id/cgFaculty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        app:singleSelection="true"
+                        app:selectionRequired="true">
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/chip_fskm"
+                            style="@style/Widget.MaterialComponents.Chip.Choice"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="FSKM (Computer Science)"
+                            android:textColor="#333333"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/chip_fpa"
+                            style="@style/Widget.MaterialComponents.Chip.Choice"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="FPA (Agrotechnology)"
+                            android:textColor="#333333"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/chip_other_faculty"
+                            style="@style/Widget.MaterialComponents.Chip.Choice"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Other / Not Specified"
+                            android:textColor="#333333"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+                    </com.google.android.material.chip.ChipGroup>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="#FFFFFF"
+                app:strokeWidth="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="2. Preferred Formats"
+                        android:textStyle="bold"
+                        android:textSize="18sp"
+                        android:textColor="#333333"/>
+
+                    <com.google.android.material.chip.ChipGroup
+                        android:id="@+id/cgFormats"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp">
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/format_workshop"
+                            style="@style/Widget.MaterialComponents.Chip.Filter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Workshops"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/format_seminar"
+                            style="@style/Widget.MaterialComponents.Chip.Filter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Seminars / Talks"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/format_competition"
+                            style="@style/Widget.MaterialComponents.Chip.Filter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Competitions"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/format_social"
+                            style="@style/Widget.MaterialComponents.Chip.Filter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Social Festivals"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+                    </com.google.android.material.chip.ChipGroup>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="#FFFFFF"
+                app:strokeWidth="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="3. Your Goals"
+                        android:textStyle="bold"
+                        android:textSize="18sp"
+                        android:textColor="#333333"/>
+
+                    <com.google.android.material.chip.ChipGroup
+                        android:id="@+id/cgGoals"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp">
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/goal_technical"
+                            style="@style/Widget.MaterialComponents.Chip.Filter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Technical Skills"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/goal_agri_science"
+                            style="@style/Widget.MaterialComponents.Chip.Filter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Plant Science"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/goal_soft_skills"
+                            style="@style/Widget.MaterialComponents.Chip.Filter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Soft Skills"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/goal_networking"
+                            style="@style/Widget.MaterialComponents.Chip.Filter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Networking"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/goal_spiritual"
+                            style="@style/Widget.MaterialComponents.Chip.Filter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Spiritual"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/goal_social"
+                            style="@style/Widget.MaterialComponents.Chip.Filter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Socializing"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+                    </com.google.android.material.chip.ChipGroup>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="#FFFFFF"
+                app:strokeWidth="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="4. Topics you love"
+                        android:textStyle="bold"
+                        android:textSize="18sp"
+                        android:textColor="#333333"/>
+
+                    <com.google.android.material.chip.ChipGroup
+                        android:id="@+id/cgTopics"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp">
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/topic_programming"
+                            style="@style/Widget.MaterialComponents.Chip.Filter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Programming"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/topic_cybersecurity"
+                            style="@style/Widget.MaterialComponents.Chip.Filter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Cybersecurity"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/topic_plantation"
+                            style="@style/Widget.MaterialComponents.Chip.Filter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Plantation"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/topic_livestock"
+                            style="@style/Widget.MaterialComponents.Chip.Filter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Livestock"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/topic_sports"
+                            style="@style/Widget.MaterialComponents.Chip.Filter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Sports"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/topic_music"
+                            style="@style/Widget.MaterialComponents.Chip.Filter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Music"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/topic_entrepreneurship"
+                            style="@style/Widget.MaterialComponents.Chip.Filter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Business"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/topic_volunteering"
+                            style="@style/Widget.MaterialComponents.Chip.Filter"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Volunteering"
+                            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+                    </com.google.android.material.chip.ChipGroup>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="#FFFFFF"
+        android:elevation="16dp"
+        android:padding="16dp"
+        android:orientation="vertical">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/nextButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Save Preferences"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:cornerRadius="12dp"
+            app:backgroundTint="#6200EE"/> <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_gravity="center"
+        android:visibility="gone"
+        android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

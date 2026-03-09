@@ -1,0 +1,55 @@
+<resources>
+
+    <string name="app_name">Project FYP</string>
+
+    <string-array name="event_categories">
+        <item>Academic</item>
+        <item>Non-Academic</item>
+    </string-array>
+
+    <string-array name="event_types">
+        <item>Student Leadership</item>
+        <item>Community Service</item>
+        <item>Sports</item>
+        <item>Creative/Entertainment</item>
+        <item>Spirituality</item>
+        <item>Entrepreneurship</item>
+        <item>Workshop</item>
+        <item>Seminar/Talk</item>
+        <item>Festival</item>
+        <item>Competition</item>
+        <item>Cultural Activity</item>
+        <item>Exhibition</item>
+        <item>Other:</item>
+    </string-array>
+
+    <string-array name="event_organizers">
+        <item>FSKM</item>
+        <item>FPA</item>
+        <item>HEA</item>
+        <item>HEP</item>
+        <item>MPP</item>
+        <item>Academic Society Club</item>
+        <item>Sports Club</item>
+        <item>SULAM</item>
+        <item>Other:</item>
+    </string-array>
+
+    <string-array name="event_benefits">
+        <item>Technical Skills</item>
+        <item>Soft Skills</item>
+        <item>e-Cert</item>
+        <item>Networking</item>
+        <item>Career Development</item>
+        <item>e-Merit</item>
+        <item>Prizes</item>
+        <item>Free Food</item>
+        <item>Free Merchandise</item>
+        <item>Cultural Exposure</item>
+        <item>Health &amp; Wellness</item>
+        <item>Entertainment</item>
+        <item>Knowledge</item>
+        <item>Other:</item>
+    </string-array>
+
+</resources>

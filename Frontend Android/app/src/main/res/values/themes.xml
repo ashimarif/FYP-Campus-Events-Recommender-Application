@@ -1,0 +1,30 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- *** THIS IS THE FIX *** -->
+    <!-- Change the parent to "NoActionBar" -->
+    <style name="Theme.ProjectFYP" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- *** END OF FIX *** -->
+
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/uitm_purple</item>
+        <item name="colorPrimaryVariant">@color/uitm_purple_light</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/uitm_magenta</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+    </style>
+
+    <!-- Splash Screen Theme (Already correct) -->
+    <style name="Theme.ProjectFYP.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/uitm_purple</item>
+        <item name="android:statusBarColor">@color/uitm_purple</item>
+    </style>
+
+    <!-- We don't need this theme anymore, the base theme handles it -->
+    <!-- <style name="Theme.ProjectFYP.NoActionBar" ... /> -->
+
+</resources>
